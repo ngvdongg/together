@@ -1,0 +1,245 @@
+.food-room-details {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+}
+
+.food-room-details-header {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.food-room-details-header h2 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.room-metadata {
+  display: flex;
+  gap: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.room-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.add-friend-button,
+.payment-meal-button,
+.payment-meal-diff-button {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  white-space: nowrap;
+}
+
+.add-friend-button:hover,
+.payment-meal-button:hover,
+.payment-meal-diff-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.add-friend-button:active,
+.payment-meal-button:active,
+.payment-meal-diff-button:active {
+  transform: translateY(0);
+}
+
+.payment-meal-button {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+}
+
+.payment-meal-button:hover {
+  box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+}
+
+.payment-meal-diff-button {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+}
+
+.payment-meal-diff-button:hover {
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+.food-room-table-container {
+  flex: 1;
+  overflow: auto;
+}
+
+.food-room-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.food-room-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.food-room-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.food-room-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.2s ease;
+}
+
+.food-room-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.food-room-table td {
+  padding: 15px;
+  color: #333;
+  font-size: 14px;
+}
+
+.food-room-table tfoot {
+  background: #f8f9fa;
+  font-weight: 600;
+}
+
+.food-room-table tfoot td {
+  padding: 15px;
+  border-top: 2px solid #667eea;
+}
+
+.total-label {
+  text-align: right;
+  color: #333;
+}
+
+.total-amount {
+  color: #667eea;
+  font-size: 16px;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.status-active {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-inactive {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.debt-amount {
+  font-weight: 600;
+  color: #333;
+  font-family: 'Courier New', monospace;
+}
+
+.friend-name-link {
+  color: #667eea;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.friend-name-link:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+/* Scrollbar styling */
+.food-room-table-container::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.food-room-table-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.food-room-table-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.food-room-table-container::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+@media (max-width: 768px) {
+  .food-room-details {
+    padding: 15px;
+  }
+
+  .food-room-table {
+    font-size: 12px;
+  }
+
+  .food-room-table th,
+  .food-room-table td {
+    padding: 10px;
+  }
+
+  .room-metadata {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .food-room-details-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .room-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .add-friend-button,
+  .payment-meal-button,
+  .payment-meal-diff-button {
+    width: 100%;
+  }
+}
+

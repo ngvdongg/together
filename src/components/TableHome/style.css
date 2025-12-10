@@ -1,0 +1,257 @@
+
+.table-data-master-home {
+   width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+ tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.2s ease;
+}
+
+ tbody tr:hover {
+  background: #f8f9fa;
+}
+
+td {
+  padding: 15px;
+  color: #333;
+  font-size: 14px;
+}
+
+/* .table-data-master-home {
+  .ant-table-placeholder {
+    border: 1px solid #e8e8e8 !important;
+    border-radius: 0px !important;
+  }
+  .ant-table-thead > tr > th,
+  .ant-table-tbody > tr > td {
+    text-align: left;
+    font-size: 16px;
+    font-family: HyundaiSansTextKR;
+    background-color: #fff;
+  }
+
+  .ant-table-thead {
+    tr {
+      th {
+        background: #f6f3f2;
+        opacity: 1;
+        text-align: center;
+        .ant-table-column-title {
+          font-family: HyundaiSansHeadKR;
+          font-size: 16px;
+          letter-spacing: 0px;
+          color: #000000 !important;
+          opacity: 1;
+        }
+      }
+    }
+  }
+
+  .table_tooltip_value {
+    text-align: left;
+  }
+
+  .table_tooltip_name {
+    text-align: left;
+  }
+
+  .table_tooltip_des {
+    text-align: left;
+  }
+
+  .ant-pagination {
+    li {
+      min-width: 32px !important;
+      height: 32px !important;
+    }
+
+    .ant-pagination-item {
+      text-align: center;
+      font-family: HyundaiSansTextKR;
+      font-size: 16px;
+      letter-spacing: 0px;
+      color: #676767;
+      opacity: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: none !important;
+    }
+
+    .ant-pagination-item-active {
+      border: 1px solid #002c5f !important;
+      background: #ffffff !important;
+      opacity: 1;
+
+      a {
+        text-align: center;
+        font-family: HyundaiSansTextKR;
+        font-size: 16px;
+        letter-spacing: 0px;
+        color: #002c5f !important;
+        opacity: 1;
+      }
+    }
+
+    .ant-pagination-next,
+    .ant-pagination-prev {
+      a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        i {
+          svg {
+            width: 16px;
+            height: 16px;
+            opacity: 1;
+          }
+        }
+      }
+    }
+
+    .ant-pagination-options {
+      .ant-select-selection {
+        width: 105px;
+        height: 32px;
+        border-radius: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .ant-select-selection-selected-value {
+          text-align: left;
+          font-family: HyundaiSansTextKR;
+          font-size: 16px;
+          letter-spacing: 0px;
+          color: #676767;
+          opacity: 1;
+        }
+
+        .ant-select-arrow {
+          svg {
+            width: 16px;
+            height: 16px;
+            opacity: 1;
+          }
+        }
+      }
+
+      .ant-pagination-options-quick-jumper {
+        text-align: left;
+        font-family: HyundaiSansTextKR;
+        font-size: 16px;
+        letter-spacing: 0px;
+        color: #676767;
+        opacity: 1;
+
+        input {
+          width: 48px;
+          height: 32px;
+          border-radius: 0;
+        }
+      }
+    }
+  }
+
+  .ant-table table {
+    border-collapse: collapse;
+  }
+
+  .ant-checkbox {
+    opacity: 1;
+
+    .ant-checkbox-inner {
+      border: 2px solid #007fa8;
+      width: 20px !important;
+      height: 20px !important;
+      border-radius: 0;
+
+      &:after {
+        background-color: #007fa8;
+        // left: 23%;
+      }
+    }
+
+    .ant-checkbox-input:focus {
+      border-color: #ffffff;
+    }
+  }
+
+  .ant-checkbox-wrapper-checked {
+    &:hover {
+      border-color: #007fa8;
+    }
+  }
+
+  .ant-checkbox-checked {
+    .ant-checkbox-inner {
+      background-color: #007fa8;
+      border-radius: 0;
+    }
+
+    &:after {
+      border: none;
+    }
+  }
+
+  .ant-checkbox-disabled {
+    border-color: #d9d9d9 !important;
+
+    .ant-checkbox-inner {
+      background-color: #e5e5e5;
+    }
+  }
+
+  .ant-table-selection-column {
+    text-align: center !important;
+    width: 60px !important;
+  }
+
+  .ant-table-fixed {
+    .ant-table-thead {
+      tr {
+        height: 44px !important;
+      }
+    }
+
+    .ant-table-tbody {
+      tr {
+        height: 50px !important;
+      }
+    }
+  }
+
+  .ant-table-fixed-left {
+    width: 60px;
+
+    .ant-table-tbody {
+      tr {
+        td {
+          text-align: center !important;
+        }
+      }
+    }
+  }
+} */

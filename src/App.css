@@ -1,0 +1,36 @@
+.ant-layout.ant-layout-has-sider {
+  flex-direction: column !important;
+}
+/* .App {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+} 
+  
+/* .Left-Box{
+  border: 1px solid #222222;
+  background-color: green;
+  width: 15%;
+  text-align: center;
+}
+.Content-Box{
+  border: 1px solid #222222;
+  background-color: khaki;
+  text-align: center;
+  height: 90%;
+}
+.Top-Box{
+  border: 1px solid #222222;
+  text-align: center;
+  height: 10%;
+}
+.Top-Img{
+  height: 100%;
+  width: 100%;
+}
+.Center-Box{
+  border: 1px solid #222222;
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+} */

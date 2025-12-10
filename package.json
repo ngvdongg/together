@@ -1,0 +1,33 @@
+{
+  "name": "together",
+  "version": "1.0.0",
+  "description": "Together - A React application with authentication features",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "antd": "^5.28.1",
+    "react": "^18.2.0",
+    "react-datepicker": "^8.10.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.66.1",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^6.20.0",
+    "styled-components": "^6.1.19",
+    "universal-cookie": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.0",
+    "eslint": "^8.55.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "vite": "^4.5.0"
+  }
+}

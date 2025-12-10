@@ -1,0 +1,54 @@
+.input_Text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* flex-wrap: wrap; */
+
+}
+
+.inputfield {
+  padding: 8px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.inputfield:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.inputfield:disabled {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+
+.filter-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-section label {
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.date-input {
+  padding: 8px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.date-input:focus {
+  outline: none;
+  border-color: #667eea;
+}

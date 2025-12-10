@@ -1,0 +1,16 @@
+.textfield{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  .label{
+    font-family: HyundaiSansTextKR;
+    b{
+      color: #E63312;
+    }
+  }
+  .content{
+    margin-top: 7px;
+    font-family: HyundaiSansHeadKR;
+    color: #002C5F;
+  }
+}

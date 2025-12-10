@@ -1,0 +1,25 @@
+.button-component:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.button-component:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.button-component:disabled {
+  background-color: #f5f5f5 !important;
+  color: rgba(0, 0, 0, 0.25) !important;
+  border-color: #d9d9d9 !important;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.button-component:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.button-component:active {
+  transform: translateY(0);
+}
